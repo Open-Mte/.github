@@ -1,34 +1,44 @@
 <p align="center">
-  <a href="https://github.com/Open-Mte/mte">
-    <img src="https://github.com/Open-Mte/mte/raw/main/resources/icon.png" width="96" height="96" alt="MTE">
+  <a href="https://github.com/Open-Mte/Mte">
+    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/resources/icon.png" width="96" height="96" alt="MTE">
   </a>
 </p>
 
 <h1 align="center">Open-Mte</h1>
 
 <p align="center">
-  我们在开发 <strong>MTE</strong>，一款面向本地项目的轻量原生代码编辑器。
+  Building <strong>MTE</strong> — a lightweight, responsive native code editor for macOS, Windows, and Linux.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Open-Mte/mte">项目仓库</a> ·
-  <a href="https://github.com/Open-Mte/mte#命令行">从源码运行</a> ·
-  <a href="https://github.com/Open-Mte/mte#快捷键">快捷键</a> ·
-  <a href="https://github.com/Open-Mte/mte#从源代码构建">构建指南</a>
+  <a href="https://github.com/Open-Mte/Mte">Repository</a> ·
+  <a href="https://github.com/Open-Mte/Mte/releases">Releases</a> ·
+  <a href="https://github.com/Open-Mte/Mte#quick-start">Quick start</a> ·
+  <a href="https://github.com/Open-Mte/Mte#features">Features</a> ·
+  <a href="https://github.com/Open-Mte/Mte#build-and-test">Build &amp; test</a>
 </p>
 
-## 从浏览代码到检查改动
+<p align="center">
+  <a href="https://github.com/Open-Mte/Mte">
+    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/assets/screenshots/mte-en.png" alt="MTE editing markup.go in the dark theme, with the Explorer, syntax highlighting, and minimap visible">
+  </a>
+</p>
 
-把项目文件夹拖进 MTE，就可以在同一个窗口里读代码、做修改、查看 Git 差异。
+## From reading code to shipping changes
 
-- **浏览文件**　单击文件时，MTE 会复用同一个预览标签页。双击文件或开始编辑，就能保留当前标签页。
-- **查找和编辑**　工作区搜索也能找到尚未保存的修改。跳到匹配位置后，可以用多光标同时编辑文件中的多处文本。
-- **检查改动**　保存后，在「源代码管理」中分别查看已暂存和未暂存的更改，按需切换并排或行内差异视图。
+Open a local folder in MTE to browse files, edit code, inspect diagnostics, run terminal commands, and review Git changes in one native window.
 
-MTE 用 Go 编写。文件树、编辑器和 Git 差异视图都采用 [MyGo](https://github.com/egoist/mygo) 的原生组件，运行时无需 Node.js 或 WebView。
+- **Editing & navigation** — Tree-sitter syntax highlighting, multiple cursors, code folding, minimap, split views with shared undo history, reusable preview tabs, and Quick Open for files, lines, symbols, and commands.
+- **Fast, safe workspaces** — On-demand folder loading with live file watching, background workspace search that includes unsaved edits, local file history, and external-change detection before saving.
+- **LSP & integrated terminal** — Built-in Language Server Protocol support with diagnostic hover cards and a Problems panel, alongside a native multi-session terminal with shell profiles, split panes, and clickable file links.
+- **Built-in Git workflow** — Inline and side-by-side diffs, line and hunk staging, inline Git Blame, three-way merge conflict resolution, and support for multiple repositories, worktrees, and submodules.
 
-## 参与 Open-Mte
+MTE is written in Go with [MyGo](https://github.com/egoist/mygo) native UI components for macOS, Windows, and Linux (x64 and ARM64), with no Node.js or WebView at runtime.
 
-日常写代码时，有哪一步你希望 MTE 做得更简单？欢迎在 [Discussions](https://github.com/Open-Mte/mte/discussions) 分享具体场景。
+## Get involved
 
-遇到问题可以在 [Issues](https://github.com/Open-Mte/mte/issues) 提交复现步骤和预期结果。想动手改进 MTE，可以从[开发指南](https://github.com/Open-Mte/mte#开发)开始。
+- **Try MTE** — Download prebuilt binaries from [Releases](https://github.com/Open-Mte/Mte/releases) or run from source using the [Quick start](https://github.com/Open-Mte/Mte#quick-start) guide.
+- **Share ideas** — Tell us which part of your daily coding workflow MTE can make smoother in [Discussions](https://github.com/Open-Mte/Mte/discussions).
+- **Report issues & contribute** — Open a report with reproduction steps in [Issues](https://github.com/Open-Mte/Mte/issues), or check [Build and test](https://github.com/Open-Mte/Mte#build-and-test) to start developing locally.
+
+MTE is open source under the [GNU General Public License v3.0](https://github.com/Open-Mte/Mte/blob/main/LICENSE).
