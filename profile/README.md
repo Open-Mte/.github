@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/Open-Mte/Mte">
-    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/assets/screenshots/mte-en.png" alt="MTE editing markup.go in the dark theme, with the Explorer, syntax highlighting, and minimap visible">
+    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/website/assets/screenshots/mte-en.png" alt="MTE editing markup.go in the dark theme, with the Explorer, syntax highlighting, and minimap visible">
   </a>
 </p>
 
