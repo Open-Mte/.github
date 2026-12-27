@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Open-Mte/Mte">
-    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/resources/icon.png" width="96" height="96" alt="MTE">
+    <img src="https://raw.githubusercontent.com/Open-Mte/Mte/main/website/assets/icon.png" width="96" height="96" alt="MTE">
   </a>
 </p>
 
